@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralVault</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111827;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#7afcc8;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+}
+
+section{
+    padding:80px 8%;
+}
+
+h2{
+    margin-bottom:40px;
+    text-align:center;
+    font-size:32px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    background:linear-gradient(90deg,#7afcc8,#ff7ac8);
+    color:#0f172a;
+}
+
+/* CRICKET SECTION */
+.cricket{
+    background:#111827;
+    text-align:center;
+}
+
+.cricket-box{
+    background:#1f2937;
+    padding:40px;
+    border-radius:20px;
+    max-width:600px;
+    margin:0 auto;
+}
+
+.cricket-box p{
+    margin:20px 0;
+    color:#cbd5e1;
+}
+
+/* VIDEO BUNDLE SECTION */
+.bundles{
+    background:#0f172a;
+}
+
+.bundle-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.bundle-card{
+    background:#1f2937;
+    padding:30px;
+    border-radius:20px;
+    width:280px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.bundle-card:hover{
+    transform:translateY(-10px);
+}
+
+.price{
+    font-size:22px;
+    margin:15px 0;
+    color:#7afcc8;
+}
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">ViralVault</div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#cricket">Cricket</a>
+        <a href="#bundles">Bundles</a>
+    </div>
+</nav>
+
+<!-- CRICKET SECTION -->
+<section class="cricket" id="cricket">
+    <h2>🏏 Live Cricket Match</h2>
+    <div class="cricket-box">
+        <h3>Official Match Streaming</h3>
+        <p>Watch our organized cricket match live in HD quality. Click below to access the live stream.</p>
+        
+        <!-- 🔥 ADD YOUR LIVE LINK HERE -->
+        <a href="YOUR-LIVE-LINK-HERE" class="btn" target="_blank">Watch Live</a>
+    </div>
+</section>
+
+<!-- VIDEO BUNDLE SECTION -->
+<section class="bundles" id="bundles">
+    <h2>🎬 Premium Video Bundles</h2>
+
+    <div class="bundle-container">
+
+        <div class="bundle-card">
+            <h3>Starter Bundle</h3>
+            <p>Basic video collection with highlights and bonus content.</p>
+            <div class="price">₹49</div>
+            
+            <!-- 🔥 ADD PAYMENT LINK HERE -->
+            <a href="upi://pay?pa=himanshumaheswari75@okhdfcbank&pn=Himanshu&am=49&cu=INR&tn=Bundle 49 Purchase" class="btn">
+Pay ₹49
+</a>
+        </div>
+
+        <div class="bundle-card">
+            <h3>Pro Bundle</h3>
+            <p>Full match recording + exclusive behind-the-scenes footage.</p>
+            <div class="price">₹69</div>
+            
+            <!-- 🔥 ADD PAYMENT LINK HERE -->
+            <a href="upi://pay?pa=himanshumaheswari75@okhdfcbank&pn=Himanshu&am=69&cu=INR&tn=Bundle 69 Purchase" class="btn">
+Pay ₹69
+</a> 
+        </div>
+
+       
+    </div>
+</section>
+
+<footer>
+    © 2026 ViralVault | All Rights Reserved
+</footer>
+
+</body>
+</html> 
